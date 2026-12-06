@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "gogurclient",
+  "version": "${version}",
+  "name": "GOGURCLIENT",
+  "description": "Klient PvP w stylu Lunar: HUD, keystrokes, zoom, auto message, alt manager, optymalizacje.",
+  "authors": ["GOGUR"],
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "entrypoints": { "client": ["pl.gogur.client.GogurClient"] },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
